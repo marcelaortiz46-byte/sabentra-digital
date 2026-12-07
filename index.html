@@ -2,10 +2,93 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sabentra Digital</title>
+<style>
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #160d25;
+  color: white;
+  text-align: center;
+}
+header {
+  padding: 75px 20px;
+  background: linear-gradient(135deg, #30134d, #7135a0);
+}
+h1 { font-size: 42px; margin: 0 0 15px; }
+h2 { color: #d6a9ff; }
+header h2 { color: white; }
+p { font-size: 17px; line-height: 1.7; }
+section { padding: 45px 20px; }
+.boton {
+  display: inline-block;
+  padding: 14px 28px;
+  background: #a96ae8;
+  color: white;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 15px;
+}
+.curso {
+  background: #302044;
+  padding: 30px 22px;
+  margin: 25px auto;
+  border-radius: 18px;
+  max-width: 450px;
+}
+.etiqueta { color: #d6a9ff; font-weight: bold; }
+.contenedor { max-width: 850px; margin: auto; }
+footer {
+  padding: 25px;
+  background: #10091c;
+  font-size: 14px;
+}
+</style>
 </head>
 <body>
-<h1>Sabentra Digital</h1>
-<h2>Aprendé. Emprendé. Crecé.</h2>
+<header>
+  <h1>Sabentra Digital</h1>
+  <h2>Aprendé. Emprendé. Crecé.</h2>
+  <p>Tu espacio para aprender, descubrir y transformar tus conocimientos en oportunidades.</p>
+  <a href="#cursos" class="boton">Explorar cursos</a>
+</header>
+
+<main>
+<section id="cursos">
+  <div class="contenedor">
+    <h2>Nuestras formaciones</h2>
+    <p>Descubrí nuevas herramientas y aprendé a tu ritmo.</p>
+    <div class="curso">
+      <h2>Tarot desde cero</h2>
+      <p>Aprendé a interpretar las cartas, comprender sus significados y desarrollar tus propias lecturas.</p>
+      <p class="etiqueta">Próximamente disponible</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="contenedor">
+    <h2>Aprendé a tu ritmo</h2>
+    <p>Formaciones online organizadas en módulos, con clases, materiales de estudio y evaluaciones para acompañar tu aprendizaje.</p>
+  </div>
+</section>
+
+<section>
+  <div class="contenedor">
+    <h2>Tu crecimiento comienza acá</h2>
+    <p>Aprendé nuevas habilidades, desarrollá tus conocimientos y preparate para crear tus propias oportunidades.</p>
+    <a href="#cursos" class="boton">Conocer las formaciones</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>Sabentra Digital © 2026</p>
+  <p>Aprendé. Emprendé. Crecé.</p>
+</footer>
 </body>
 </html>
